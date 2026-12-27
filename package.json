@@ -1,0 +1,12 @@
+{
+  "name": "skycoins-crash-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Virtual-coin crash game starter project; no real-money wagering or cashout",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
